@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lecture Recommendation System</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Facial Expression Based</h1>
+
+        <h2>Lecture Recommendation System</h2>
+
+        <div class="camera-box">
+            <img id="camera"
+                 src="{{ url_for('video_feed') }}">
+        </div>
+
+        <div class="result-box">
+
+            <h3>Detected Emotion</h3>
+
+            <p id="emotion">Waiting...</p>
+
+            <p id="recommendation">
+                Start the camera
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
